@@ -1,0 +1,57 @@
+[
+    {
+        "service": "auth",
+        "tenant": "A",
+        "simulated_worker": "worker1",
+        "container_name": "tp-auth",
+        "container_id": "864cb23381df8ab267ca206ab961b8d3b2b92c6cfa3058a1d5fd4419779b541d",
+        "image": "nginx:alpine",
+        "port": 8081,
+        "url": "http://localhost:8081",
+        "status": "launched"
+    },
+    {
+        "service": "products",
+        "tenant": "B",
+        "simulated_worker": "worker2",
+        "container_name": "tp-products",
+        "container_id": "d5717db145d13e9c30a6294a3a70abd2abd1db5adf5aeb511446c03b02975452",
+        "image": "nginx:alpine",
+        "port": 8082,
+        "url": "http://localhost:8082",
+        "status": "launched"
+    },
+    {
+        "service": "payment",
+        "tenant": "A",
+        "simulated_worker": "worker1",
+        "container_name": "tp-payment",
+        "container_id": "1b0d61b07c7a6300851a5ece48a52edd6a2b4aeaaaa7602c63be9e68c34b5190",
+        "image": "nginx:alpine",
+        "port": 8083,
+        "url": "http://localhost:8083",
+        "status": "launched"
+    },
+    {
+        "service": "notification",
+        "tenant": "C",
+        "simulated_worker": "worker2",
+        "container_name": "tp-notification",
+        "container_id": "ba922769ba46fdd76047b5fece8d910190232219cbfdd9d12f402becff8956e8",
+        "image": "nginx:alpine",
+        "port": 8084,
+        "url": "http://localhost:8084",
+        "status": "launched"
+    },
+    {
+        "service": "reservation",
+        "tenant": "B",
+        "simulated_worker": "worker2",
+        "container_name": "tp-reservation",
+        "container_id": "f2a9b8538e51c6f20e211494ef8c4ed5d585350b3df93aab95eff73d848ddc69",
+        "image": "nginx:alpine",
+        "port": 8085,
+        "url": "http://localhost:8085",
+        "status": "launched"
+    }
+]
